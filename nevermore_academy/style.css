@@ -1,0 +1,83 @@
+/* PENGATURAN WARNA & FONT */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+:root {
+    --bg-dark: #050505;         /* background halaman */
+    --primary-purple: #583c5c;  /* navbar & footer */
+    --card-lilac: #bcaec2;      /* warna kartu */
+    --text-dark: #1a1a1a;       /* teks dalam kartu */
+    --text-white: #ffffff;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-white);
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, .navbar-brand, .section-title {
+  font-family: 'Playfair Display', serif;
+}
+
+/* --- Navbar --- */
+.custom-navbar {
+    background-color: var(--primary-purple) !important;
+}
+
+/* --- Hero Section --- */
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), url('nevermore.webp'); 
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh; 
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+.btn-custom {
+    background-color: #6d7a47; 
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-weight: 600;
+}
+.btn-custom:hover { background-color: #566138; color: white; }
+
+/* --- Cards (Visi Misi & Prodi) --- */
+.card-lilac {
+    background-color: var(--card-lilac);
+    color: var(--text-dark);
+    border: none;
+    border-radius: 16px;
+    transition: transform 0.3s ease;
+}
+
+.card-lilac:hover {
+    transform: translateY(-5px);
+}
+
+/* --- Gallery Images --- */
+.gallery-img {
+    border-radius: 12px;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    filter: brightness(0.8) contrast(1.1); 
+    transition: all 0.3s;
+}
+.gallery-img:hover {
+    filter: brightness(1);
+    transform: scale(1.02);
+}
+
+footer {
+  background-color: var(--primary-purple);
+  color: white;
+  text-align: center;
+  padding: 40px 0;
+  border-top: 1px solid #444;
+}
